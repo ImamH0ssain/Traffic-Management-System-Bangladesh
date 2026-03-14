@@ -1,0 +1,16 @@
+# Traffic Monitoring System - Requirements
+# Install with: pip install -r requirements.txt
+
+# Core
+numpy>=1.21.0
+opencv-python>=4.5.0
+
+# ONNX Runtime (GPU version includes CUDA/TensorRT support, falls back to CPU)
+onnxruntime-gpu>=1.15.0
+
+# GUI
+PyQt5>=5.15.0
+
+# System Monitoring
+psutil>=5.8.0
+gputil>=1.4.0
